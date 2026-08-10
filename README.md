@@ -104,6 +104,7 @@ SOURCES  →  INGESTION  →  RAW LANDING  →  RAW STORAGE  →  TRANSFORMATION
 
 | Layer | Tool |
 |---|---|
+| Infrastructure | Terraform (AWS provisioning) |
 | Ingestion | Python |
 | Raw landing zone | AWS S3 |
 | Raw storage | Snowflake (bronze, via external stage + COPY INTO) |
